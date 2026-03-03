@@ -1,0 +1,16 @@
+[
+    {
+        "id": "1",
+        "title": "Premium SMS Forwarding",
+        "description": "One-time setup for SMS forwarding features.",
+        "price": 4.99,
+        "image": ""
+    },
+    {
+        "id": "2",
+        "title": "Monthly Subscription",
+        "description": "Monthly plan for advanced features.",
+        "price": 1.99,
+        "image": ""
+    }
+]
